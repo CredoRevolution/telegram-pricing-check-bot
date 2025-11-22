@@ -1,0 +1,35 @@
+{
+  "name": "telegram-pricing-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot that OCRs receipt photos using Google Cloud Vision and appends parsed data to an Excel file.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CredoRevolution/telegram-pricing-check-bot.git"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ocr",
+    "google-vision",
+    "excel",
+    "receipts"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CredoRevolution/telegram-pricing-check-bot/issues"
+  },
+  "homepage": "https://github.com/CredoRevolution/telegram-pricing-check-bot#readme",
+  "dependencies": {
+    "@google-cloud/vision": "^5.3.4",
+    "axios": "^1.13.2",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
