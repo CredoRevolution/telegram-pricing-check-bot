@@ -77,28 +77,6 @@ Excel file will contain columns: Дата, Магазин, Сумма, Сыро�
 - Secrets must not be committed. .gitignore excludes .env and credential files
 - node_modules, logs, Excel outputs are ignored as well
 
-## Push this project to your GitHub repo
-
-If this folder is not already a git repo or has a different remote, run these commands in PowerShell from the project root:
-
-```powershell
-git init
-git add .
-git commit -m "Initial commit: Telegram Pricing Check Bot"
-
-git branch -M main
-git remote add origin https://github.com/CredoRevolution/telegram-pricing-check-bot.git
-git push -u origin main
-```
-
-If the remote already exists but points elsewhere, update it:
-
-```powershell
-git remote set-url origin https://github.com/CredoRevolution/telegram-pricing-check-bot.git
-git push -u origin main
-```
-
-Make sure you have access rights to the GitHub repo and are authenticated (Git Credential Manager, PAT, or SSH).
 
 ## Troubleshooting
 
